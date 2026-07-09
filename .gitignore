@@ -1,0 +1,3 @@
+# See backend/.gitignore and frontend/.gitignore for the specifics.
+.DS_Store
+*.log
