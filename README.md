@@ -186,3 +186,11 @@ designed so each drops into its own slice.
 | DB access | Only in `repositories/`. Services call repos via `providers`. |
 | New env var | Add to the right `config/*.py` **and** `.env.example` (backend) or `lib/env.*.ts` (frontend). |
 | Talking to the backend | Only via `apiClient` (browser) or the BFF proxy. Never a direct fetch to `GATEWAY_URL` from the browser. |
+
+---
+
+## About
+
+Built and maintained by [Rishabh Maurya](https://buildkodiq.com/team/rishabh-maurya) at **[BuildKodiq](https://buildkodiq.com)**, a two-engineer studio building AI agents, workflow automation and Next.js + FastAPI products. This is the base we start client MVPs from.
+
+Need it extended into your product (billing, multi-tenancy, background jobs, AI features)? See [MVP development](https://buildkodiq.com/services/mvp-development) or email hello@buildkodiq.com.
